@@ -1,0 +1,31 @@
+body{
+    background-color: rgba(113, 61, 255, 0.781);
+    
+}
+.usti{
+    background-color: black;
+    height: 600px;
+    width:800px ;
+    margin: auto;
+    border: 7px solid red;
+    padding: 50px;
+}
+.text{
+    height: 250px;
+    width: 650px;
+    background-color: aqua;
+    margin: auto;
+    padding: 0 0 10 0;
+}
+.yozish{
+    text-align: center;
+    margin: auto;
+    padding: 70px;
+    font-size: 20px;
+}
+h1{
+    text-align: center;
+    color: aliceblue;
+    font-size: 70px;
+    margin: 100px;
+}
